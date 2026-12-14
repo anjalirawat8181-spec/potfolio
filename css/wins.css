@@ -1,0 +1,11 @@
+.wins-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.win{padding:1.8rem 1.6rem}
+.win .n{font-family:var(--font-display);font-size:clamp(3.2rem,8vw,5.5rem);line-height:1;display:block}
+.win h3{font-family:var(--font-display);font-size:1.15rem;text-transform:uppercase;margin:.6rem 0 .3rem}
+.win p{font-size:.88rem;opacity:.85}
+.win p.why{margin-top:.6rem;opacity:1;font-weight:600}
+.certs{margin-top:40px;background:var(--white);border:var(--border-w) solid var(--ink);box-shadow:var(--shadow)}
+.certs h3{font-family:var(--font-mono);font-weight:700;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;padding:.8rem 1.4rem;background:var(--ink);color:var(--yellow)}
+.cert{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:.9rem 1.4rem;border-top:2px solid var(--ink)}
+.certs h3+.cert{border-top:0}
+.cert span{font-family:var(--font-mono);font-size:.78rem;color:var(--gray-mono);text-transform:uppercase;letter-spacing:.05em}

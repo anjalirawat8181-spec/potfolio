@@ -1,0 +1,6 @@
+.marquee{border-top:var(--border-w) solid var(--ink);border-bottom:var(--border-w) solid var(--ink);background:var(--ink);color:var(--yellow);overflow:hidden}
+.marquee-track{display:flex;width:max-content;animation:scroll 28s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track span{font-family:var(--font-display);font-size:1.5rem;text-transform:uppercase;padding:.7rem 0;white-space:nowrap;display:inline-flex;align-items:center;line-height:1}
+.marquee-track span::after{content:"★";margin:0 1.6rem;font-size:1.1rem}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
