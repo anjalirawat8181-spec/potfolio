@@ -10,7 +10,7 @@ Components.about = () => `
       <div class="about-col c-blue"><span class="ghost-num" aria-hidden="true">04</span><h3>Leads</h3><p>Runs cross-functional teams from idea to execution — 1,200+ people reached, 8+ partnerships secured as Community Service Director.</p></div>
     </div>
     <dl class="facts card rv">
-      <dt>Institution</dt><dd>Fr. Conceição Rodrigues College of Engineering, Mumbai</dd>
+      <dt>Institution</dt><dd>Fr. Conceicao Rodrigues College of Engineering, Mumbai</dd>
       <dt>Degree</dt><dd>B.E. Computer Engineering, Sept 2024 – May 2028</dd>
       <dt>Coursework</dt><dd>Data Structures &amp; Algorithms, Operating Systems, Computer Networks, DBMS (SQL), Data Warehousing &amp; Mining</dd>
       <dt>Programs</dt><dd>Katalyst India Scholar (2024–2028, four-year program for women in STEM) · Goldman Sachs Catalyst Program mentee (structured DSA program + LLM/RAG fundamentals module)</dd>
